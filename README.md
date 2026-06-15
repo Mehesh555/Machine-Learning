@@ -12,6 +12,11 @@ The repository is organized by topic-specific folders, each containing hands-on 
 
 * **`Numpy/`** – Multi-dimensional array operations, vectorization, mathematical functions, and indexing techniques.
 * **`Pandas/`** – Data cleaning, Series and DataFrame manipulations, handling missing values, grouping, and merging datasets.
+* **Statistics/** – Foundations of descriptive and inferential statistics, covering:
+    * *Measures & Meanings:* Interpreting Central Tendency (Mean, Median, Mode) and understanding the "why" behind data distributions.
+    * *Descriptive Analysis:* Leveraging **NumPy** for numerical statistical operations and **Pandas** for quick summary statistics, correlation, and covariance tracking.
+    * *Inferential Statistics:* Conducting hypothesis testing, finding p-values, and running statistical tests using **SciPy** (`scipy.stats`).
+    * *Statistical Visualization:* Combining **Matplotlib** and **Seaborn** to visually plot distributions, confidence intervals, and statistical relationships directly from data frames.
 * **`Matplotlib/`** – Core data visualization techniques, line plots, scatter plots, bar charts, and figure customizations.
 * **`Seaborn/`** – Advanced, statistically-driven statistical visualizations, heatmaps, pairplots, and distribution plots.
 
@@ -22,6 +27,7 @@ The repository is organized by topic-specific folders, each containing hands-on 
 * **Language:** Python
 * **Environment:** Jupyter Lab / Jupyter Notebook via Git Bash
 * **Data Manipulation:** NumPy, Pandas
+* **Statistical Analysis:** SciPy (`scipy.stats`)
 * **Data Visualization:** Matplotlib, Seaborn
 
 ---
